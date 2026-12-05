@@ -799,5 +799,36 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "crv-tourning-c5951e34-e078-4618-8df0-31c3971c23d2",
+    "brand": "Honda",
+    "name": "CRV tourning",
+    "year": 2025,
+    "type": "SUV",
+    "fuel": "Hybride",
+    "price": 25000000,
+    "price_display": "25 000 000 FCFA",
+    "price_words": "Vingt cinq millions",
+    "location": "Yaoundé",
+    "specs": "Honda CR-V 2025 hybrid Tout équipé Toit ouvrant Démarrage à distance Démarrage automatique Sièges en tissu  Caméra de recul Jantes alliage Déjà dédouané Prix 25 millions NÉGOCIABLE  Disponible À YAOUNDÉ  Opportunité à saisir WhatsApp : ￼⁨6 20 48 32 55⁩ Appel 691650428",
+    "description": "Honda CR-V 2025 hybrid\nTout équipé\nToit ouvrant\nDémarrage à distance\nDémarrage automatique\nSièges en tissu \nCaméra de recul\nJantes alliage\nDéjà dédouané\nPrix 25 millions NÉGOCIABLE \nDisponible À YAOUNDÉ \nOpportunité à saisir\nWhatsApp : ￼⁨6 20 48 32 55⁩\nAppel 691650428",
+    "cover": "01.jpg",
+    "photos": 11,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
