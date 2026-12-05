@@ -742,5 +742,32 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "ml350-71737f2f-f96a-4f74-b4ef-a2525a14f303",
+    "brand": "Mercedes-Benz",
+    "name": "Ml350",
+    "year": 2013,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 9000000,
+    "price_display": "9 000 000 FCFA",
+    "price_words": "Neuf millions",
+    "location": "Yaoundé",
+    "specs": "Mercedes ML 350 4Matic 2013 occasion Cameroun  Propre Pack AMG  Climatisation d'origine Commandé aux volant Clignotant aux rétroviseurs Immatriculé Siège en cuir beige  Vitre électrique Toit ouvrant Moteur V6 Verrouillage malle arrière automatique  4×4 actif Lecteur vidéo bluetooth Peinture d'origine Prix 9 millions Disponible à Yaoundé Contact 691650428",
+    "description": "Mercedes ML 350 4Matic 2013 occasion Cameroun  Propre\nPack AMG \nClimatisation d'origine\nCommandé aux volant\nClignotant aux rétroviseurs\nImmatriculé\nSiège en cuir beige \nVitre électrique\nToit ouvrant\nMoteur V6\nVerrouillage malle arrière automatique \n4×4 actif\nLecteur vidéo bluetooth\nPeinture d'origine\nPrix 9 millions\nDisponible à Yaoundé\nContact 691650428",
+    "cover": "01.jpg",
+    "photos": 7,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
