@@ -769,5 +769,35 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "gle350-2023-f8ad2dbb-be39-4f3a-9441-7f88aa5a4f8b",
+    "brand": "Mercedes-Benz",
+    "name": "Gle350 2023",
+    "year": 2023,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 50000000,
+    "price_display": "50 000 000 FCFA",
+    "price_words": "Cinquante millions",
+    "location": "Yaoundé",
+    "specs": "MERCEDES-BENZ GLE 350 4MATIC 2023 - AMG LINE - YAOUNDÉ* > > Vous cherchez un SUV qui impose le respect sans vous ruiner en carburant ? > > Voici la GLE 350 2023, la version la plus intelligente de la gamme GLE. Même luxe, même confort, même présence que la GLE 450, mais avec un moteur 2.0L qui consomme moins et coûte moins cher à l'entretien. > > *CARACTÉRISTIQUES :* > - Année : 2023 > - Moteur 2.0L Turbo Essence, Boîte Automatique 9G-Tronic > - Pack AMG LINE extérieur et intérieur > - Calandre Diamant + Jantes AMG + Marchepieds latéraux > - Gris Argent Métallisé > - Intérieur Cuir Noir, Éclairage d'ambiance > - Double écran tactile MBUX, Apple CarPlay / Android Auto > - Toit ouvrant panoramique > - Caméra 360°, Capteurs avant / arrière > - Sièges électriques, Hayon électrique, Clé mains libres > > *PAPIERS :* > Dédouanée Vérifiable sur COSMOS (portran.cm) avec le VIN avant achat. > > *PRIX : 50 000 000 FCFA - Légèrement négociable* > Visible à Yaoundé sur rendez-vous. > Contact : 691650428  > > Pas de \"c'est encore disponible ?\" pour rien. Si vous êtes sérieux, appelez, on fixe la visite.",
+    "description": "MERCEDES-BENZ GLE 350 4MATIC 2023 - AMG LINE - YAOUNDÉ*\n>\n> Vous cherchez un SUV qui impose le respect sans vous ruiner en carburant ?\n>\n> Voici la GLE 350 2023, la version la plus intelligente de la gamme GLE. Même luxe, même confort, même présence que la GLE 450, mais avec un moteur 2.0L qui consomme moins et coûte moins cher à l'entretien.\n>\n> *CARACTÉRISTIQUES :*\n> - Année : 2023\n> - Moteur 2.0L Turbo Essence, Boîte Automatique 9G-Tronic\n> - Pack AMG LINE extérieur et intérieur\n> - Calandre Diamant + Jantes AMG + Marchepieds latéraux\n> - Gris Argent Métallisé\n> - Intérieur Cuir Noir, Éclairage d'ambiance\n> - Double écran tactile MBUX, Apple CarPlay / Android Auto\n> - Toit ouvrant panoramique\n> - Caméra 360°, Capteurs avant / arrière\n> - Sièges électriques, Hayon électrique, Clé mains libres\n>\n> *PAPIERS :*\n> Dédouanée Vérifiable sur COSMOS (portran.cm) avec le VIN avant achat.\n>\n> *PRIX : 50 000 000 FCFA - Légèrement négociable*\n> Visible à Yaoundé sur rendez-vous.\n> Contact : 691650428 \n>\n> Pas de \"c'est encore disponible ?\" pour rien. Si vous êtes sérieux, appelez, on fixe la visite.",
+    "cover": "01.jpg",
+    "photos": 10,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
