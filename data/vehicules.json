@@ -888,5 +888,37 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "tucson-116a9273-ef32-4d59-90a9-fb0e6ad26fb4",
+    "brand": "Hyundai",
+    "name": "Tucson",
+    "year": 2012,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 7800000,
+    "price_display": "7 800 000 FCFA",
+    "price_words": "Sept millions huit cents mille",
+    "location": "Yaoundé",
+    "specs": "Tucson 2012 occasion d'Europe essence 4 cylindres kilométrage 123 milles km boîte automatic siège en cuir AWD 4X4 actifs",
+    "description": "Tucson 2012 occasion d'Europe essence 4 cylindres kilométrage 123 milles km boîte automatic siège en cuir AWD 4X4 actifs",
+    "cover": "01.jpg",
+    "photos": 12,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
