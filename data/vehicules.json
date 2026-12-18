@@ -953,5 +953,34 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "corolla-115-54be462f-ea54-4dfe-9579-ad204609340c",
+    "brand": "Toyota",
+    "name": "Corolla 115",
+    "year": 2005,
+    "type": "Compacte",
+    "fuel": "Essence",
+    "price": 3500000,
+    "price_display": "3 500 000 FCFA",
+    "price_words": "Trois millions cinq cents",
+    "location": "Yaoundé",
+    "specs": "Toyota 115 premier choix 🫶🏻 .Nouvellement immatriculé  .boîte manuelle  .habitacle ultra propre 👍🏿 .climatisé🥶 .papier à jour  Aucun panne mécanique 🧰  Prix cadeau 3,5 Yaoundé Contact 691650428",
+    "description": "Toyota 115 premier choix 🫶🏻\n.Nouvellement immatriculé \n.boîte manuelle \n.habitacle ultra propre 👍🏿\n.climatisé🥶\n.papier à jour \nAucun panne mécanique 🧰 \nPrix cadeau 3,5\nYaoundé\nContact 691650428",
+    "cover": "01.jpg",
+    "photos": 9,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
