@@ -1045,5 +1045,34 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "bmw-x5-99d175b2-6219-451a-9294-ed83970258ae",
+    "brand": "BMW",
+    "name": "BMW X5",
+    "year": 2012,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 6000000,
+    "price_display": "6 000 000 FCFA",
+    "price_words": "Six millions",
+    "location": "Yaoundé",
+    "specs": "BMW X5 2012 extrêmement propre  Moteur V6 essence  Boite automatique  Climatisation glaciale  Volant direct  Commande au volant  Démarrage à bouton  Double toit ouvrant  4×4 très actif  5places familiales  Siège en cuir gris électrique  Jante chromée sport  Peinture d'origine très propre  Tous les papiers sont à jour prêt à voyager",
+    "description": "BMW X5 2012 extrêmement propre \nMoteur V6 essence \nBoite automatique \nClimatisation glaciale \nVolant direct \nCommande au volant \nDémarrage à bouton \nDouble toit ouvrant \n4×4 très actif \n5places familiales \nSiège en cuir gris électrique \nJante chromée sport \nPeinture d'origine très propre \nTous les papiers sont à jour prêt à voyager",
+    "cover": "01.jpg",
+    "photos": 9,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
