@@ -1013,5 +1013,37 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-rav4-2011-a18d9cb1-7df7-465b-8003-dadfb03cc758",
+    "brand": "Toyota",
+    "name": "Toyota rav4 2011",
+    "year": 2011,
+    "type": "4x4",
+    "fuel": "Essence",
+    "price": 8500000,
+    "price_display": "8 500 000 FCFA",
+    "price_words": "Huit millions cinq cents",
+    "location": "Yaoundé",
+    "specs": "Toyota Rav4 2011 occasion d'Europe 1er choix très propre 2 semaines au pays  Moteur DUAL vvti essence impeccable  Boite automatique  Climatisation glaciale  Commande au volant  4×4 très actif  5places familiales  Siège en tissu très propre  Jante chromée  Peinture d'origine très propre  Tous les papiers douane sont complèt ! Visible sur Yaoundé",
+    "description": "Toyota Rav4 2011 occasion d'Europe 1er choix très propre 2 semaines au pays \nMoteur DUAL vvti essence impeccable \nBoite automatique \nClimatisation glaciale \nCommande au volant \n4×4 très actif \n5places familiales \nSiège en tissu très propre \nJante chromée \nPeinture d'origine très propre \nTous les papiers douane sont complèt !\nVisible sur Yaoundé",
+    "cover": "01.jpg",
+    "photos": 12,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
