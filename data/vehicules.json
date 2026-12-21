@@ -1074,5 +1074,33 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "lexus-rx300h-c4aefbbe-77c7-478f-bdb2-e9ee6dd4b8ab",
+    "brand": "Lexus",
+    "name": "Lexus RX300H",
+    "year": 2018,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 16500000,
+    "price_display": "16 500 000 FCFA",
+    "price_words": "Seize millions cinq cents mille",
+    "location": "Yaoundé",
+    "specs": "16.500.000f Lexus rx300H  Occasion d’Europe  Hybride  Automatique  Essence  Clim  Full option  Siège en cuir  87173 klm  Yaounde",
+    "description": "16.500.000f \nLexus rx300H \nOccasion d’Europe \nHybride \nAutomatique \nEssence \nClim \nFull option \nSiège en cuir \n87173 klm \nYaounde",
+    "cover": "01.jpg",
+    "photos": 8,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
