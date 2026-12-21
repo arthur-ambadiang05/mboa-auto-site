@@ -982,5 +982,36 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "rav4-2008-3a763b74-c284-48d1-bc7d-99cb1595b752",
+    "brand": "Toyota",
+    "name": "Rav4 2008",
+    "year": 2008,
+    "type": "SUV",
+    "fuel": "Diesel",
+    "price": 6500000,
+    "price_display": "6 500 000 FCFA",
+    "price_words": "Six millions cinq cents mille",
+    "location": "Yaoundé",
+    "specs": "Le vrai Cho Cho Cho Cho  Cho Cho Cho Cho Cho Cho  🔥🔥🔥🔥🔥🔥🔥🔥🔥 🔥🔥🔥🔥🔥🔥🔥🔥🔥 🔥🔥🔥🔥🔥🔥🔥🔥🔥 🔥🔥🔥🔥🔥🔥🔥🔥🔥 Toyota Rav4 occasion d’Europe  Moteur diesel année 2008 La voiture c’est full options  Lecteur vidéo d’origine  Démarrage en bouton d’origine  Penture d’origine sans retouche  Siège en cuir d’origine propre  Climatisation d’origine la voiture  Est très très propre visible sur  Yaoundé chez Assan shérif export  Prix cadeau 🎁 6 millions 500 milles",
+    "description": "Le vrai Cho Cho Cho Cho \nCho Cho Cho Cho Cho Cho \n🔥🔥🔥🔥🔥🔥🔥🔥🔥\n🔥🔥🔥🔥🔥🔥🔥🔥🔥\n🔥🔥🔥🔥🔥🔥🔥🔥🔥\n🔥🔥🔥🔥🔥🔥🔥🔥🔥\nToyota Rav4 occasion d’Europe \nMoteur diesel année 2008\nLa voiture c’est full options \nLecteur vidéo d’origine \nDémarrage en bouton d’origine \nPenture d’origine sans retouche \nSiège en cuir d’origine propre \nClimatisation d’origine la voiture \nEst très très propre visible sur \nYaoundé chez Assan shérif export \nPrix cadeau 🎁 6 millions 500 milles",
+    "cover": "01.jpg",
+    "photos": 11,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
