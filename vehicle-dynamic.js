@@ -18,8 +18,9 @@
       const v = Array.isArray(vehicles) ? vehicles.find(x => x.slug === slug) : null;
       if (!v) throw new Error("Véhicule introuvable");
 
-      const model = v.name + (String(v.name).includes(String(v.year)) ? "" : " " + v.year);
-      document.title = model + " à " + v.location + " | Mboa Auto";
+      const name = String(v.name || "").trim(), brand = String(v.brand || "").trim(), year = String(v.year || "");
+      const model = (brand && !name.toLowerCase().startsWith(brand.toLowerCase()) ? brand + " " : "") + name + (year && !name.includes(year) ? " " + year : "");
+      document.title = model + " à vendre à " + v.location + " | Mboa Auto";
       const desc = document.querySelector('meta[name="description"]');
       if (desc) desc.setAttribute("content", model + " à vendre à " + v.location + ", Cameroun. " + v.fuel + " · " + v.type + ". Prix : " + v.price_display + ". Photos et contact direct avec Mboa Auto.");
 
@@ -61,7 +62,7 @@
           '</div>' +
           '<aside class="vehicle-info">' +
             '<p class="eyebrow">' + esc(v.brand) + ' • ' + esc(v.year) + '</p>' +
-            '<h1>' + esc(v.name) + '</h1>' +
+            '<h1>' + esc(model) + '</h1>' +
             '<div class="detail-price">' + esc(v.price_display) + '</div>' +
             (v.price_words ? '<p class="price-words" style="margin-top:-8px;color:#9ca3af;font-size:14px">' + esc(v.price_words) + '</p>' : '') +
             '<p class="detail-desc">' + esc(v.description) + '</p>' +
