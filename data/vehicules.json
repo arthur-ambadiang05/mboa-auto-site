@@ -1114,8 +1114,8 @@
     "price_display": "25 000 000 FCFA",
     "price_words": "Vingt-cinq millions de francs CFA",
     "location": "Yaoundé",
-    "specs": "Automatique • Essence • 4×4 • Blanc",
-    "description": "Honda CR-V 2024 à vendre. SUV blanc, boîte automatique, moteur essence et transmission 4×4. Prix : 25 000 000 FCFA. Contactez Mboa Auto pour les renseignements complémentaires et organiser une visite.",
+    "specs": "Automatique • Essence • 4×4 • Blanc • 60 000 km • Excellent état",
+    "description": "Honda CR-V 2024 à vendre. SUV blanc en excellent état, boîte automatique, moteur essence et transmission 4×4. Kilométrage : 60 000 km. Prix : 25 000 000 FCFA. Contactez Mboa Auto pour les renseignements complémentaires et organiser une visite.",
     "cover": "01.jpg",
     "photos": 10,
     "photo_files": [
@@ -1131,6 +1131,7 @@
       "10.jpg"
     ],
     "status": "disponible",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "detail_url": "/vehicules/vehicle.html?slug=cr-v-2024-b0b07d6b-b28e-42e7-a432-9c6a9004345f"
   }
 ]
