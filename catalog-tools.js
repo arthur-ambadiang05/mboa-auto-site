@@ -1,7 +1,7 @@
 (() => {
  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  let vehicles=[],availability=[],selection=[];try{selection=JSON.parse(localStorage.getItem('mboa-compare')||'[]').filter(s=>typeof s==='string').slice(0,3);}catch{}
- const href=v=>v.detail_url||'/vehicules/annonce-'+v.slug+'.html';
+ const href=v=>(v.detail_url||'/vehicules/annonce-'+v.slug+'.html').replace(/\.html$/, '');
  const transmission=v=>v.transmission||(/automatique/i.test(v.specs)?'Automatique':/manuelle/i.test(v.specs)?'Manuelle':'À préciser');
  function save(){try{localStorage.setItem('mboa-compare',JSON.stringify(selection));}catch{}renderBar();renderComparison();}
  function renderBar(){

@@ -22,7 +22,7 @@ export function buildSeo(output) {
  writeFileSync(resolve(output,'_redirects'),redirects);
  const esc=value=>String(value??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
  const json=value=>JSON.stringify(value).replace(/</g,'\\u003c');
- const href=v=>v.detail_url||'/vehicules/annonce-'+v.slug+'.html';
+ const href=v=>(v.detail_url||'/vehicules/annonce-'+v.slug+'.html').replace(/\.html$/, '');
  const enquiry=v=>'Bonjour Mboa Auto, je souhaite avoir des informations sur '+v.name+' affiché à '+v.price_display+'. Est-il toujours disponible ?\nLien de l’annonce : https://mboaauto.com'+href(v);
  const model=fullModel;
  const description=v=>`${model(v)} à vendre à ${v.location}, Cameroun. ${v.fuel} · ${v.type}. Prix : ${v.price_display}. Photos et contact direct avec Mboa Auto.`;
@@ -89,7 +89,38 @@ export function buildSeo(output) {
  for(const url of buildSearchPages(output,vehicles,href)) {
   sitemap=sitemap.replace('</urlset>','<url><loc>'+esc(url)+'</loc></url>\n</urlset>');
  }
- writeFileSync(resolve(output,'sitemap.xml'),sitemap);
+ // Netlify Pretty URLs redirects filename.html to filename. Canonical tags,
+ // Open Graph, structured-data URLs, sitemap and internal links must all agree
+ // with the final 200 URL, while the generated .html files and old links remain.
+ const pageNames=readdirSync(resolve(output,'vehicules'))
+  .filter(name=>name.endsWith('.html') && name!=='vehicle.html')
+  .map(name=>'/vehicules/'+name);
+ pageNames.push('/reparations.html','/acheter-depuis-etranger.html');
+ const cleanLinks=content=>{
+  for (const path of pageNames) {
+   const clean=path.slice(0,-5);
+   content=content.replaceAll(path,clean)
+    .replaceAll(encodeURIComponent(path),encodeURIComponent(clean));
+  }
+  return content;
+ };
+ for(const name of ['index.html','reparations.html','acheter-depuis-etranger.html',
+   ...readdirSync(resolve(output,'vehicules')).filter(n=>n.endsWith('.html')).map(n=>'vehicules/'+n)]) {
+  const file=resolve(output,name);
+  if(existsSync(file))writeFileSync(file,cleanLinks(readFileSync(file,'utf8')));
+ }
+ // Rewrite only redirect destinations, never the old source paths.
+ const redirectFile=resolve(output,'_redirects');
+ const existingRedirects=readFileSync(redirectFile,'utf8');
+ writeFileSync(redirectFile,existingRedirects.split('\n').map(line=>{
+   const parts=line.trim().split(/\s+/);
+   if(parts.length>=3 && pageNames.includes(parts[1])) {
+     parts[1]=parts[1].slice(0,-5);
+     return parts.join(' ');
+   }
+   return line;
+ }).join('\n'));
+ writeFileSync(resolve(output,'sitemap.xml'),cleanLinks(sitemap));
  console.log('SEO: catalogue lisible sans JavaScript et fiches véhicules avec titres, descriptions et sitemap.');
 }
 if(process.argv[1]===import.meta.filename)buildSeo(resolve(process.argv[2]||'public-site'));

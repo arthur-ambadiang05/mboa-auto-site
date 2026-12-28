@@ -30,7 +30,7 @@
         canonical.rel = "canonical";
         document.head.appendChild(canonical);
       }
-      canonical.href = location.origin + (v.detail_url || "/vehicules/annonce-" + encodeURIComponent(slug) + ".html");
+      canonical.href = location.origin + (v.detail_url || "/vehicules/annonce-" + encodeURIComponent(slug) + ".html").replace(/\.html$/, "");
 
       if (root.querySelector(".vehicle-info")) return;
 
@@ -50,7 +50,7 @@
 
       const wa = encodeURIComponent(
         "Bonjour Mboa Auto, je suis intéressé par " + v.name +
-        " affiché à " + v.price_display + ". Est-il toujours disponible ?\nLien de l’annonce : " + new URL(v.detail_url || "/vehicules/annonce-" + encodeURIComponent(slug) + ".html", "https://mboaauto.com").href
+        " affiché à " + v.price_display + ". Est-il toujours disponible ?\nLien de l’annonce : " + new URL((v.detail_url || "/vehicules/annonce-" + encodeURIComponent(slug) + ".html").replace(/\.html$/, ""), "https://mboaauto.com").href
       );
 
       root.innerHTML =

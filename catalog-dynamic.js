@@ -17,7 +17,7 @@
       const available = vehicles.filter(v => v.status === "disponible");
 
       grid.innerHTML = available.map((vehicle, index) => {
-        const detailUrl = vehicle.detail_url || ("/vehicules/annonce-" + encodeURIComponent(vehicle.slug) + ".html");
+        const detailUrl = (vehicle.detail_url || ("/vehicules/annonce-" + encodeURIComponent(vehicle.slug) + ".html")).replace(/\.html$/, "");
         const waText = encodeURIComponent(
           "Bonjour Mboa Auto, je souhaite avoir des informations sur " +
           vehicle.name + " affiché à " + vehicle.price_display + ". Est-il toujours disponible ?\nLien de l’annonce : " + new URL(detailUrl, "https://mboaauto.com").href
