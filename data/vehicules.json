@@ -1173,5 +1173,36 @@
     "mileage_km": 90000,
     "engine": "Essence, 4 cylindres",
     "condition": "used"
+  },
+  {
+    "slug": "toyota-corolla-verso-2006-7-places",
+    "brand": "Toyota",
+    "name": "Corolla Verso 2006 – 7 places",
+    "year": 2006,
+    "type": "Monospace",
+    "fuel": "Essence",
+    "price": 6000000,
+    "price_display": "6 000 000 FCFA",
+    "price_words": "Six millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "7 places • Essence VVT-i • Boîte manuelle • 91 000 km • Occasion Europe • Volant direct • Peinture d’origine • Full options",
+    "description": "Toyota Corolla Verso 2006 à vendre à Yaoundé. Monospace 7 places, occasion Europe, moteur essence VVT-i, boîte manuelle, 91 000 km, volant direct, peinture d’origine et full options. Prix : 6 000 000 FCFA. Photos réelles du véhicule. Contactez Arthur sur WhatsApp au +237 691 650 428 pour confirmer la disponibilité et organiser une visite.",
+    "cover": "01.jpg",
+    "photos": 7,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true,
+    "transmission": "Manuelle",
+    "mileage_km": 91000,
+    "engine": "Essence VVT-i",
+    "condition": "used"
   }
 ]
