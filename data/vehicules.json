@@ -1133,5 +1133,37 @@
     "status": "disponible",
     "google_sync_requested": true,
     "detail_url": "/vehicules/vehicle.html?slug=cr-v-2024-b0b07d6b-b28e-42e7-a432-9c6a9004345f"
+  },
+  {
+    "slug": "toyota-auris-2012-arrivage-berlin-265f1316-e64d-4abf-a95f-53b0a6cb5782",
+    "brand": "Toyota",
+    "name": "Toyota Auris 2012 - Arrivage Berlin",
+    "year": 2012,
+    "type": "Compacte",
+    "fuel": "Essence",
+    "price": 6500000,
+    "price_display": "6 500 000 FCFA",
+    "price_words": "Six millions cinq cent mille francs CFA, légèrement discutable",
+    "location": "Yaoundé",
+    "specs": "Manuelle • Essence • 4 cylindres • 90 000 km • Blanche • Arrivage Allemagne",
+    "description": "CHOCHO ! Toyota Auris 2012 blanche, occasion importée de Berlin (Allemagne), arrivée au Cameroun le 28 décembre 2026. Moteur essence 4 cylindres et boîte manuelle, 90 000 km. Disponible à Yaoundé. Prix : 6 500 000 FCFA légèrement discutable. Photos réelles du véhicule. Venez constater par vous-même ! Appel / WhatsApp : +237 691 650 428.",
+    "cover": "01.jpg",
+    "photos": 12,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
