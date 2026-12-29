@@ -18,6 +18,9 @@
       const v = Array.isArray(vehicles) ? vehicles.find(x => x.slug === slug) : null;
       if (!v) throw new Error("Véhicule introuvable");
 
+      // The build already supplies canonical, contextual metadata and structured details.
+      if (root.querySelector(".vehicle-info")) return;
+
       const name = String(v.name || "").trim(), brand = String(v.brand || "").trim(), year = String(v.year || "");
       const model = (brand && !name.toLowerCase().startsWith(brand.toLowerCase()) ? brand + " " : "") + name + (year && !name.includes(year) ? " " + year : "");
       document.title = model + " à vendre à " + v.location + " | Mboa Auto";
@@ -31,8 +34,6 @@
         document.head.appendChild(canonical);
       }
       canonical.href = location.origin + (v.detail_url || "/vehicules/annonce-" + encodeURIComponent(slug) + ".html").replace(/\.html$/, "");
-
-      if (root.querySelector(".vehicle-info")) return;
 
       const files = Array.isArray(v.photo_files) && v.photo_files.length
         ? v.photo_files

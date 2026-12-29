@@ -711,7 +711,11 @@
       "15.jpg"
     ],
     "status": "disponible",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "transmission": "Automatique",
+    "mileage_km": 113654,
+    "engine": "Essence, 4 cylindres",
+    "condition": "used"
   },
   {
     "slug": "landcruiser-prado-txl-e35ef879-4307-4905-8cd7-65059c425cfc",
@@ -1164,6 +1168,10 @@
       "12.jpg"
     ],
     "status": "disponible",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "transmission": "Manuelle",
+    "mileage_km": 90000,
+    "engine": "Essence, 4 cylindres",
+    "condition": "used"
   }
 ]
