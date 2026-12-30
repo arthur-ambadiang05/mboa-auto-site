@@ -1270,5 +1270,42 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-rav4-2008-angleterre-4x4",
+    "brand": "Toyota",
+    "name": "Toyota RAV4 2008 – Angleterre, 4×4",
+    "year": 2008,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 6000000,
+    "price_display": "6 000 000 FCFA",
+    "price_words": "Six millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Automatique • Essence VVT-i • 4×4 • 79 297 miles (≈ 127 600 km) • Sièges en cuir • Climatisation • Origine Angleterre • Volant converti • Gris foncé",
+    "description": "Toyota RAV4 2008 gris foncé à vendre à Yaoundé. Occasion importée d’Angleterre, volant converti, boîte automatique, moteur essence VVT-i et transmission 4×4. Intérieur cuir et climatisation. Compteur : 79 297 miles, soit environ 127 600 km. Excellent état selon le propriétaire, à constater lors de la visite. Prix : 6 000 000 FCFA. Photos réelles. Visite sur rendez-vous à Yaoundé : +237 620 483 255 / +237 691 650 428.",
+    "cover": "01.jpg",
+    "photos": 13,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true,
+    "transmission": "Automatique",
+    "mileage_km": 127600,
+    "engine": "Essence VVT-i",
+    "condition": "used"
   }
 ]
