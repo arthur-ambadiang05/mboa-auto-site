@@ -1204,5 +1204,38 @@
     "mileage_km": 91000,
     "engine": "Essence VVT-i",
     "condition": "used"
+  },
+  {
+    "slug": "toyota-fortuner-2023-95f22add-c2bc-439d-8922-f99b17148f8d",
+    "brand": "Toyota",
+    "name": "Toyota Fortuner 2023",
+    "year": 2023,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 25000000,
+    "price_display": "25 000 000 FCFA",
+    "price_words": "Vingt-cinq millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Automatique • Essence 4 cylindres • 4x4 • Climatisation • Sièges en cuir • 80 000 km • Blanc • Excellent état • Occasion Europe",
+    "description": "Toyota Fortuner 2023 blanc à vendre à Yaoundé. Occasion d’Europe, boîte automatique, moteur essence 4 cylindres, transmission 4x4, climatisation et sièges en cuir. Kilométrage : 80 000 km. Excellent état. Prix : 25 000 000 FCFA. Photos réelles du véhicule. Visible à Yaoundé sur rendez-vous. Appel / WhatsApp : +237 620 48 32 55 ou +237 691 650 428.",
+    "cover": "01.jpg",
+    "photos": 13,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
