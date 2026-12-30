@@ -1237,5 +1237,38 @@
     ],
     "status": "disponible",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-land-cruiser-prado-250-2026-b56a25cf-c0dd-4b63-af54-9559b47ef11e",
+    "brand": "Toyota",
+    "name": "Toyota Land Cruiser Prado 250 2026",
+    "year": 2026,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 62000000,
+    "price_display": "62 000 000 FCFA",
+    "price_words": "Soixante-deux millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Automatique • Essence • 4×4 • Environ 7 000 km • Noir • Occasion Dubaï",
+    "description": "Toyota Land Cruiser Prado 250 2026 noir à vendre à Yaoundé. Occasion Dubaï, boîte automatique, moteur essence et transmission 4×4. Kilométrage : environ 7 000 km. Prix : 62 000 000 FCFA. Photos réelles du véhicule. Contact et visite sur rendez-vous à Yaoundé : +237 620 483 255 / +237 691 650 428.",
+    "cover": "01.jpg",
+    "photos": 13,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg"
+    ],
+    "status": "disponible",
+    "google_sync_requested": true
   }
 ]
