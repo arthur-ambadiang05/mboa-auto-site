@@ -6,6 +6,7 @@ const esc=v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>
 const json=v=>JSON.stringify(v).replace(/</g,'\\u003c');
 const fmt=n=>new Intl.NumberFormat('fr-FR').format(n)+' FCFA';
 export function fullModel(v){
+ if(v.slug==='gle350-2023-f8ad2dbb-be39-4f3a-9441-7f88aa5a4f8b'&&v.year===2023&&v.brand==='Mercedes-Benz')return 'Mercedes-Benz GLE 350 4MATIC 2023';
  const name=String(v.name||'').trim(), brand=String(v.brand||'').trim();
  const prefix=brand && !name.toLowerCase().startsWith(brand.toLowerCase()) ? brand+' ' : '';
  const year=String(v.year||'');
@@ -15,7 +16,7 @@ export function fullModel(v){
 // Curated pages answer distinct buyer intents, use the same live catalogue and
 // never invent inventory, prices or availability. Avoid listing sold vehicles.
 const groups=[
- {slug:'toyota-rav4-yaounde',label:'Toyota RAV4',title:'Toyota RAV4 à vendre à Yaoundé',filter:v=>v.brand==='Toyota'&&/rav4/i.test(v.name),intro:'Comparez les Toyota RAV4 d’occasion à Yaoundé, par année, motorisation et prix en FCFA. Pour les trajets quotidiens comme les déplacements hors de la ville, vérifiez la transmission, le kilométrage, les équipements et les documents de chaque exemplaire. Les prix ci-dessous sont ceux des annonces de Mboa Auto, pas une estimation générale du marché.',tip:'Avant la visite, confirmez la boîte automatique ou manuelle, le carburant, et si le véhicule dispose réellement de quatre roues motrices. Lors de l’essai, vérifiez la suspension, les freins et les reprises en côte ; demandez l’historique d’entretien et les documents.'},
+ {slug:'toyota-rav4-yaounde',label:'Toyota RAV4',title:'Toyota RAV4 à vendre à Yaoundé',filter:v=>v.brand==='Toyota'&&/rav4/i.test(v.name),intro:'Comparez les Toyota RAV4 d’occasion à Yaoundé, par année, motorisation et prix en FCFA. Vous cherchez un RAV4 2012, 2016 ou un autre millésime au Cameroun ? Consultez les prix des exemplaires affichés ci-dessous, puis vérifiez la transmission, le kilométrage, les équipements et les documents de chacun. Les prix sont ceux du catalogue Mboa Auto, pas une estimation du marché.',tip:'Avant la visite, confirmez la boîte automatique ou manuelle, le carburant, et si le véhicule dispose réellement de quatre roues motrices. Lors de l’essai, vérifiez la suspension, les freins et les reprises en côte ; demandez l’historique d’entretien et les documents.'},
  {slug:'toyota-auris-yaounde',label:'Toyota Auris',title:'Toyota Auris d’occasion à vendre à Yaoundé',filter:v=>v.brand==='Toyota'&&/auris/i.test(v.name),intro:'Vous recherchez une Toyota Auris à Yaoundé ? Comparez les exemplaires proposés dans le catalogue Mboa Auto : année, kilométrage renseigné, moteur, boîte de vitesses, provenance et prix affiché en FCFA. Les photos vous permettent de distinguer chaque véhicule avant de fixer une visite.',tip:'Pour une Auris d’occasion, demandez un essai en côte et vérifiez la boîte, l’embrayage si elle est manuelle, le freinage et le fonctionnement des équipements. Confirmez aussi le kilométrage et les documents de l’exemplaire choisi.'},
  {slug:'toyota-corolla-yaounde',label:'Toyota Corolla',title:'Toyota Corolla d’occasion à vendre à Yaoundé',filter:v=>v.brand==='Toyota'&&/corolla/i.test(v.name),intro:'Comparez les Toyota Corolla d’occasion affichées au catalogue de Mboa Auto à Yaoundé. Identifiez la version, le millésime, le carburant, les caractéristiques et le prix en FCFA avant de contacter Arthur.',tip:'Comparez le kilométrage, la boîte et l’état mécanique plutôt que le seul prix. Vérifiez les documents et demandez un essai avant toute décision.'},
  {slug:'toyota-occasion-yaounde',label:'Toyota d’occasion',title:'Toyota d’occasion à vendre à Yaoundé',filter:v=>v.brand==='Toyota',intro:'Choisissez entre compactes, berlines, SUV et pick-up Toyota. Comparez les prix et les caractéristiques de chaque véhicule pour sélectionner un modèle adapté à votre utilisation.',tip:'Précisez si vous privilégiez les trajets en ville, le confort familial ou les routes difficiles. Les fiches permettent de vérifier le carburant et les équipements avant une visite.'},
@@ -37,7 +38,8 @@ export function buildSearchPages(output,vehicles,href){
   const title=g.title+' | Mboa Auto', url=site+g.path;
   const prices=g.items.map(v=>Number(v.price)).filter(n=>Number.isFinite(n)&&n>0);
   const range=prices.length ? (en?'Current asking prices: ':'Prix affichés : ')+fmt(Math.min(...prices))+' – '+fmt(Math.max(...prices))+'.':'';
-  const description=g.title+'. '+(en?'See photos, listed prices and contact Mboa Auto.':'Comparez les photos et prix en FCFA, puis contactez Mboa Auto sur WhatsApp.');
+  const priceSummary=prices.length?(en?'Listed prices: ':'Prix affichés : ')+fmt(Math.min(...prices))+' – '+fmt(Math.max(...prices))+'. ':'';
+  const description=g.title+'. '+g.items.length+(en?' listings. ':' annonces. ')+priceSummary+(en?'Photos and WhatsApp contact.':'Photos et contact WhatsApp.');
   const request=en?'Hello Mboa Auto, I am looking for a vehicle in Yaoundé. My budget and preferred model: ':'Bonjour Mboa Auto, je cherche un véhicule à Yaoundé. Mon modèle et mon budget : ';
   const contact='https://wa.me/237691650428?text='+encodeURIComponent(request+'\n'+url);
   const cards=g.items.map((v,i)=>{
