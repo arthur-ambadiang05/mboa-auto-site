@@ -1720,5 +1720,35 @@
     "transmission": "Automatique",
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-corolla-altis-2016",
+    "brand": "Toyota",
+    "name": "Corolla Altis 2016",
+    "year": 2016,
+    "type": "Berline",
+    "fuel": "Essence",
+    "price": 7700000,
+    "price_display": "7 700 000 FCFA",
+    "price_words": "Sept millions sept cent mille francs CFA",
+    "location": "Yaoundé",
+    "specs": "Boîte automatique • Essence VVT-i 4 cylindres • Occasion Europe • Sièges cuir • Climatisation d’origine déclarée • Commandes au volant • Jantes chromées déclarées • Gris foncé",
+    "description": "Toyota Corolla Altis 2016 gris foncé à vendre à Yaoundé. Berline d’occasion Europe, boîte automatique, moteur essence VVT-i 4 cylindres annoncé. Sièges en cuir, commandes au volant, climatisation d’origine et jantes chromées selon les indications du vendeur. Prix : 7 700 000 FCFA. Sept photographies authentiques de l’extérieur, de l’habitacle et du moteur. Contactez Mboa Auto pour connaître les conditions de vente et organiser une visite à Yaoundé sur rendez-vous.",
+    "cover": "01.jpg",
+    "photos": 7,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg"
+    ],
+    "status": "disponible",
+    "engine": "Essence VVT-i 4 cylindres",
+    "transmission": "Automatique",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
