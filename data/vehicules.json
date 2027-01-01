@@ -454,18 +454,18 @@
   {
     "slug": "rav4-203-4cb6b061-72e9-4125-b444-9fe9f118e6a0",
     "brand": "Toyota",
-    "name": "RAV4",
+    "name": "RAV4 2003 – 4×4 automatique",
     "year": 2003,
     "type": "SUV",
     "fuel": "Essence",
-    "price": 5500000,
-    "price_display": "5 500 000 FCFA",
-    "price_words": "Cinq millions cinq cents",
+    "price": 5000000,
+    "price_display": "5 000 000 FCFA",
+    "price_words": "Cinq millions de francs CFA",
     "location": "Yaoundé",
-    "specs": "Voiture à vendre à Yaoundé.Toyota RAV4,automatique,essence,climatisé",
-    "description": "Toyota rav4 2003\nOccasion Europe \nAutomatique \nEssence 4cylindres\nClimatisé \n4*4 actif \nPeinture d’origine \nVolant direct \nSièges en tissu propre \nJantes chromées \nLecteur audio cd\nDisponible à Yaoundé \n# bonne affaire #rav4#yaounde",
+    "specs": "Boîte automatique • Essence VVT-i • 110 000 km déclarés • Occasion Europe • Volant direct • 4×4 déclaré • Climatisation • Peinture d’origine déclarée • Noir et beige",
+    "description": "Toyota RAV4 2003 noir et beige à vendre à Yaoundé. Occasion d’Europe, boîte automatique, moteur essence VVT-i, volant direct et transmission 4×4 annoncée. Climatisation et peinture d’origine selon le vendeur. Kilométrage déclaré : 110 000 km. Prix : 5 000 000 FCFA. Seize photographies authentiques du véhicule : extérieur, habitacle et moteur. Contactez Mboa Auto pour confirmer la disponibilité, les équipements et organiser une visite à Yaoundé sur rendez-vous.",
     "cover": "01.jpg",
-    "photos": 11,
+    "photos": 16,
     "photo_files": [
       "01.jpg",
       "02.jpg",
@@ -477,11 +477,20 @@
       "08.jpg",
       "09.jpg",
       "10.jpg",
-      "11.jpg"
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg",
+      "15.jpg",
+      "16.jpg"
     ],
     "status": "disponible",
     "google_sync_requested": true,
-    "detail_url": "/vehicules/vehicle.html?slug=rav4-203-4cb6b061-72e9-4125-b444-9fe9f118e6a0"
+    "detail_url": "/vehicules/vehicle.html?slug=rav4-203-4cb6b061-72e9-4125-b444-9fe9f118e6a0",
+    "engine": "Essence VVT-i",
+    "transmission": "Automatique",
+    "mileage_km": 110000,
+    "condition": "used"
   },
   {
     "slug": "pilote-d7407b1a-18e7-41b9-9dd9-efcabe5f480d",
