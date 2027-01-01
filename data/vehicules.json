@@ -1085,13 +1085,13 @@
     "name": "Lexus NX300h",
     "year": 2018,
     "type": "SUV",
-    "fuel": "Essence",
-    "price": 16500000,
-    "price_display": "16 500 000 FCFA",
-    "price_words": "Seize millions cinq cents mille",
+    "fuel": "Hybride",
+    "price": 16000000,
+    "price_display": "16 000 000 FCFA",
+    "price_words": "Seize millions de francs CFA",
     "location": "Yaoundé",
-    "specs": "16.500.000f Lexus NX300h  Occasion d’Europe  Hybride  Automatique  Essence  Clim  Full option  Siège en cuir  87173 klm  Yaounde",
-    "description": "16.500.000f \nLexus NX300h \nOccasion d’Europe \nHybride \nAutomatique \nEssence \nClim \nFull option \nSiège en cuir \n87173 klm \nYaounde",
+    "specs": "Hybride essence • Boîte automatique • 87 173 km • Climatisation • Sièges cuir rouge • Occasion d’Europe • Full options (selon le vendeur) • Gris",
+    "description": "Lexus NX300h 2018 gris à vendre à Yaoundé. Occasion d’Europe, motorisation hybride essence, boîte automatique, climatisation et sièges en cuir rouge. Kilométrage annoncé : 87 173 km. Version annoncée full options par le vendeur ; équipements exacts à vérifier lors de la visite. Prix : 16 000 000 FCFA. Photos réelles du véhicule. Contactez Mboa Auto pour organiser une visite sur rendez-vous à Yaoundé.",
     "cover": "01.jpg",
     "photos": 8,
     "photo_files": [
@@ -1105,7 +1105,11 @@
       "08.jpg"
     ],
     "status": "disponible",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "transmission": "Automatique",
+    "engine": "Hybride essence",
+    "mileage_km": 87173,
+    "condition": "used"
   },
   {
     "slug": "cr-v-2024-b0b07d6b-b28e-42e7-a432-9c6a9004345f",
