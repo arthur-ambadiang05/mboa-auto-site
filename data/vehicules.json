@@ -1398,5 +1398,40 @@
     "engine": "Essence V6",
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "jetour-t2-2023-essence",
+    "brand": "Jetour",
+    "name": "Jetour T2 2023 – Essence automatique",
+    "year": 2023,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 18000000,
+    "price_display": "18 000 000 FCFA",
+    "price_words": "Dix-huit millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Boîte automatique • Essence • Occasion Chine • Blanc • « Full option HD » selon le vendeur",
+    "description": "Jetour T2 2023 blanc à vendre à Yaoundé. Occasion importée de Chine, boîte automatique et moteur essence. Version annoncée « full option HD » par le vendeur ; équipements exacts à vérifier lors de la visite. Prix : 18 000 000 FCFA. Photos réelles de l’extérieur et de l’habitacle. Contactez Mboa Auto pour obtenir les informations complémentaires et organiser une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 12,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique",
+    "engine": "Essence",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
