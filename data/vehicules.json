@@ -1544,5 +1544,40 @@
     "engine": "V6 essence",
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-land-cruiser-prado-gx-2008-diesel-5l",
+    "brand": "Toyota",
+    "name": "Land Cruiser Prado GX 2008",
+    "year": 2008,
+    "type": "SUV",
+    "fuel": "Diesel",
+    "price": 7000000,
+    "price_display": "7 000 000 FCFA",
+    "price_words": "Sept millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Moteur diesel 5L électronique • Boîte manuelle • 4×4 • Noir",
+    "description": "Toyota Land Cruiser Prado GX 2008 noir à vendre à Yaoundé. Moteur diesel code 5L électronique, boîte manuelle et transmission 4×4. Excellent état déclaré par le vendeur. Prix : 7 000 000 FCFA. Douze photographies authentiques du véhicule. Contactez Mboa Auto pour obtenir des renseignements et organiser une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 12,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Manuelle",
+    "engine": "Diesel 5L électronique",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
