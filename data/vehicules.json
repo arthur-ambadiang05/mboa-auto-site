@@ -1598,8 +1598,8 @@
     "price_display": "4 500 000 FCFA",
     "price_words": "Quatre millions cinq cent mille francs CFA",
     "location": "Yaoundé",
-    "specs": "5 places • Essence VVT-i 4 cylindres • Occasion Europe • Climatisée • Argent • 90 000 km déclarés",
-    "description": "Toyota Corolla Verso 2005 argent, monospace 5 places à vendre à Yaoundé. Occasion Europe, moteur essence VVT-i 4 cylindres, climatisation et intérieur propre selon les informations du vendeur. Kilométrage déclaré par le vendeur : 90 000 km. Prix : 4 500 000 FCFA. Neuf photographies authentiques de l’extérieur, de l’intérieur et du moteur. Contactez Mboa Auto pour connaître les conditions de vente et organiser une visite sur rendez-vous à Yaoundé.",
+    "specs": "5 places • Essence VVT-i 4 cylindres • Occasion Europe • Climatisée • Argent • 90 000 km déclarés • Boîte manuelle",
+    "description": "Toyota Corolla Verso 2005 argent, monospace 5 places à vendre à Yaoundé. Occasion Europe, moteur essence VVT-i 4 cylindres, boîte manuelle, climatisation et intérieur propre selon les informations du vendeur. Kilométrage déclaré par le vendeur : 90 000 km. Prix : 4 500 000 FCFA. Neuf photographies authentiques de l’extérieur, de l’intérieur et du moteur. Contactez Mboa Auto pour connaître les conditions de vente et organiser une visite sur rendez-vous à Yaoundé.",
     "cover": "01.jpg",
     "photos": 9,
     "photo_files": [
@@ -1617,6 +1617,7 @@
     "engine": "Essence VVT-i 4 cylindres",
     "condition": "used",
     "google_sync_requested": true,
-    "mileage_km": 90000
+    "mileage_km": 90000,
+    "transmission": "Manuelle"
   }
 ]
