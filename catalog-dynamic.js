@@ -39,7 +39,7 @@
           '<div class="price">' + esc(vehicle.price_display) + '</div>' +
           '<div class="specs">' + esc(vehicle.specs) + '</div>' +
           '<div class="card-actions"><a class="details" href="' + detailUrl + '">Voir le véhicule</a>' +
-          '<a class="wa" href="https://wa.me/237691650428?text=' + waText +
+          '<a class="wa" href="https://wa.me/237620483255?text=' + waText +
           '" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div></article>';
       }).join("");
 

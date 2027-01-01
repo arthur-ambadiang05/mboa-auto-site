@@ -35,7 +35,7 @@
    e.preventDefault();if(busy||submitted)return;busy=true;update();$('bookingResult').textContent='Enregistrement…';
    try{const body={...Object.fromEntries(new FormData(e.target)),action:'request',requestKey},d=await api(body);remember({slug:body.slug,token:d.token});const url=follow(body.slug,d.token);
     $('bookingResult').className='booking-notice booking-success';$('bookingResult').textContent='Demande enregistrée. Référence : '+d.booking.id.slice(0,8)+'. Conservez votre lien de suivi. Arthur doit encore confirmer.';
-    $('bookingFollow').innerHTML='<a class="btn primary" href="'+esc(url)+'">Suivre ma demande</a><a class="btn" target="_blank" rel="noopener" href="https://wa.me/237691650428?text='+encodeURIComponent('Bonjour Arthur, ma demande '+d.booking.id.slice(0,8)+' concerne '+selected().name+'.\nAnnonce : https://mboaauto.com'+(selected().detail_url||'/vehicules/annonce-'+body.slug+'.html'))+'">Prévenir Arthur sur WhatsApp</a>';
+    $('bookingFollow').innerHTML='<a class="btn primary" href="'+esc(url)+'">Suivre ma demande</a><a class="btn" target="_blank" rel="noopener" href="https://wa.me/237620483255?text='+encodeURIComponent('Bonjour Arthur, ma demande '+d.booking.id.slice(0,8)+' concerne '+selected().name+'.\nAnnonce : https://mboaauto.com'+(selected().detail_url||'/vehicules/annonce-'+body.slug+'.html'))+'">Prévenir Arthur sur WhatsApp</a>';
     submitted=true;$('bookingSubmit').hidden=true;
    }catch(err){$('bookingResult').className='booking-notice booking-error';$('bookingResult').textContent=err.message;}
    finally{busy=false;update();}

@@ -26,4 +26,4 @@ export function listingUrl(v: Vehicle): string {
 export const photoUrl = (v: Vehicle, file = v.cover) => SITE + '/assets/cars/' + v.slug + '/' + encodeURIComponent(filename(file) ? file : v.cover) + '?app=1';
 export const photos = (v: Vehicle) => [...new Set([v.cover, ...(v.photo_files?.length ? v.photo_files : Array.from({ length: v.photos }, (_, i) => String(i + 1).padStart(2, '0') + '.jpg'))])].map(f => photoUrl(v, f));
 export const money = (n: number) => n.toLocaleString('fr-FR') + ' FCFA';
-export const whatsappUrl = (v: Vehicle) => 'https://wa.me/237691650428?text=' + encodeURIComponent('Bonjour Mboa Auto, je souhaite avoir des informations sur ' + v.name + ' affiché à ' + v.price_display + '. Est-il toujours disponible ?\nLien de l’annonce : ' + listingUrl(v));
+export const whatsappUrl = (v: Vehicle) => 'https://wa.me/237620483255?text=' + encodeURIComponent('Bonjour Mboa Auto, je souhaite avoir des informations sur ' + v.name + ' affiché à ' + v.price_display + '. Est-il toujours disponible ?\nLien de l’annonce : ' + listingUrl(v));

@@ -18,6 +18,6 @@
       'Ville / quartier : ' + value('repairCity'),
       'Mon besoin : ' + value('repairDetails')
     ].join('\n');
-    window.location.assign('https://wa.me/237691650428?text=' + encodeURIComponent(message));
+    window.location.assign('https://wa.me/237620483255?text=' + encodeURIComponent(message));
   });
 })();

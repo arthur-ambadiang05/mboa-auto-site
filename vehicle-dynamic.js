@@ -74,7 +74,7 @@
               '<span><small>Localisation</small><strong>' + esc(v.location) + '</strong></span>' +
             '</div>' +
             '<div class="detail-spec"><strong>Caractéristiques</strong><p>' + esc(v.specs) + '</p></div>' +
-            '<a class="btn wa-big" href="https://wa.me/237691650428?text=' + wa + '" target="_blank" rel="noopener noreferrer">Demander sur WhatsApp</a>' +
+            '<a class="btn wa-big" href="https://wa.me/237620483255?text=' + wa + '" target="_blank" rel="noopener noreferrer">Demander sur WhatsApp</a>' +
             '<a class="back-stock" href="/#vehicules">← Retour aux véhicules</a>' +
             '<a class="back-stock" href="/acheter-depuis-etranger.html">Acheter depuis l’étranger →</a>' +
           '</aside>' +

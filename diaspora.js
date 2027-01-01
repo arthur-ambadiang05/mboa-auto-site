@@ -16,6 +16,6 @@
       'Personne sur place : ' + value('diasporaLocal'),
       'Précisions : ' + (value('diasporaDetails') || 'À discuter')
     ].join('\n');
-    window.location.assign('https://wa.me/237691650428?text=' + encodeURIComponent(message));
+    window.location.assign('https://wa.me/237620483255?text=' + encodeURIComponent(message));
   });
 })();
