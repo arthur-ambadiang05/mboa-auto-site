@@ -1691,5 +1691,34 @@
     "mileage_km": 70405,
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-verso-2012-7-places",
+    "brand": "Toyota",
+    "name": "Verso 2012 – 7 places",
+    "year": 2012,
+    "type": "Monospace",
+    "fuel": "Essence",
+    "price": 7800000,
+    "price_display": "7 800 000 FCFA",
+    "price_words": "Sept millions huit cent mille francs CFA",
+    "location": "Yaoundé",
+    "specs": "7 places déclarées • Boîte automatique • Essence VVT-i 4 cylindres • Occasion Europe • Volant direct • Caméra de recul • Climatisation et peinture d’origine déclarées • Documents douaniers complets déclarés",
+    "description": "Toyota Verso 2012 noir à vendre à Yaoundé, annoncé par le vendeur sous l'appellation Corolla Verso Sport. Monospace 7 places selon ses indications, moteur essence VVT-i 4 cylindres annoncé, boîte automatique, volant direct et caméra de recul visible. Occasion Europe, climatisation et peinture d’origine, documents douaniers complets selon le vendeur ; équipement, nombre de places et documents à contrôler lors de la visite. Prix : 7 800 000 FCFA. Six photographies authentiques du véhicule. Contactez Mboa Auto pour obtenir des renseignements et organiser une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 6,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg"
+    ],
+    "status": "disponible",
+    "engine": "Essence VVT-i 4 cylindres",
+    "transmission": "Automatique",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
