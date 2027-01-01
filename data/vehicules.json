@@ -1508,5 +1508,41 @@
     "engine": "Essence VVT-i, code 1NZ-FE",
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "hyundai-santa-fe-2016-v6-7-places",
+    "brand": "Hyundai",
+    "name": "Santa Fe 2016",
+    "year": 2016,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 12800000,
+    "price_display": "12 800 000 FCFA",
+    "price_words": "Douze millions huit cent mille francs CFA",
+    "location": "Yaoundé",
+    "specs": "V6 essence • Automatique • AWD 4×4 • 7 places • Occasion Europe • Importation récente • Full options selon le propriétaire",
+    "description": "Hyundai Santa Fe 2016 noir, SUV familial 7 places à vendre à Yaoundé. Moteur essence V6, boîte automatique, transmission AWD 4×4 et occasion Europe récemment importée. Véhicule déclaré en excellent état et full options par le propriétaire. Kilométrage exact à confirmer. Prix : 12 800 000 FCFA. Les 13 photographies sont celles du véhicule proposé. Contactez Mboa Auto pour les renseignements et une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 13,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique",
+    "engine": "V6 essence",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
