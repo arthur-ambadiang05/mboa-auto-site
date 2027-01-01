@@ -1323,8 +1323,8 @@
     "price_display": "8 000 000 FCFA",
     "price_words": "Huit millions de francs CFA",
     "location": "Yaoundé",
-    "specs": "Boîte manuelle • Moteur diesel 5L • Climatisé • Gris",
-    "description": "Toyota Land Cruiser Prado 2013 gris à vendre à Yaoundé. Moteur diesel code 5L, boîte manuelle et climatisation. Prix : 8 000 000 FCFA. Photos réelles de l’extérieur, de l’habitacle et du moteur. Contactez Mboa Auto pour connaître les conditions de vente et organiser une visite sur rendez-vous à Yaoundé.",
+    "specs": "Boîte manuelle • Moteur diesel 5L • Climatisé • Gris • 90 000 km",
+    "description": "Toyota Land Cruiser Prado 2013 gris à vendre à Yaoundé. Moteur diesel code 5L, boîte manuelle et climatisation. Kilométrage : 90 000 km. Prix : 8 000 000 FCFA. Photos réelles de l’extérieur, de l’habitacle et du moteur. Contactez Mboa Auto pour connaître les conditions de vente et organiser une visite sur rendez-vous à Yaoundé.",
     "cover": "01.jpg",
     "photos": 7,
     "photo_files": [
@@ -1340,7 +1340,8 @@
     "transmission": "Manuelle",
     "engine": "Diesel 5L",
     "condition": "used",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "mileage_km": 90000
   },
   {
     "slug": "toyota-rav4-2008-europe-gris-vert",
