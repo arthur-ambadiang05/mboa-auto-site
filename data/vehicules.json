@@ -1655,5 +1655,41 @@
     "mileage_km": 90000,
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-vitz-2010-automatique",
+    "brand": "Toyota",
+    "name": "Vitz 2010 automatique",
+    "year": 2010,
+    "type": "Compacte",
+    "fuel": "",
+    "price": 4200000,
+    "price_display": "4 200 000 FCFA",
+    "price_words": "Quatre millions deux cent mille francs CFA",
+    "location": "Yaoundé",
+    "specs": "Boîte automatique • 70 405 km affichés au compteur • Moteur VVT-i • 4×4 déclaré • Occasion Europe • Une semaine au pays (vendeur) • Peinture et climatisation d’origine déclarées • Présentation sportive",
+    "description": "Toyota Vitz 2010 gris foncé à vendre à Yaoundé. Boîte automatique visible sur les photos, moteur VVT-i visible sous le capot et 70 405 km affichés au compteur. Occasion Europe, arrivée au Cameroun il y a une semaine, 4×4, présentation sportive, full options, peinture et climatisation d’origine selon les déclarations du vendeur. Transmission intégrale et équipements exacts à constater lors de la visite. Prix : 4 200 000 FCFA. Douze photographies authentiques. Contactez Mboa Auto pour des renseignements et une visite à Yaoundé sur rendez-vous.",
+    "cover": "01.jpg",
+    "photos": 12,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
+    ],
+    "status": "disponible",
+    "engine": "VVT-i",
+    "transmission": "Automatique",
+    "mileage_km": 70405,
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
