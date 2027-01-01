@@ -584,7 +584,7 @@
   {
     "slug": "auris-3438174f-a462-4e09-a46c-31367cccc58c",
     "brand": "Toyota",
-    "name": "Auris",
+    "name": "Auris 2012 – Manuelle, occasion Angleterre",
     "year": 2012,
     "type": "Compacte",
     "fuel": "Essence",
@@ -592,10 +592,10 @@
     "price_display": "5 500 000 FCFA",
     "price_words": "Cinq millions cinq cents",
     "location": "Yaoundé",
-    "specs": "Toyota Auris 2012 Occasion Angleterre Boîte manuelle Moteur essence 1NZ-FE  Vvti 4cylindres  Climatisé Peinture d'origine Prix 5,5 millions Disponible à Yaoundé barrière ahala Contact 691650428",
-    "description": "Toyota Auris 2012\nOccasion Angleterre\nBoîte manuelle \nMoteur essence 1NZ-FE \nVvti 4cylindres \nClimatisé\nPeinture d'origine\nPrix 5,5 millions\nDisponible à Yaoundé barrière ahala\nContact 691650428",
+    "specs": "Boîte manuelle • Moteur essence VVT-i, 4 cylindres • 88 000 km • Occasion Angleterre • Volant converti • Climatisation • Peinture d’origine • Argent",
+    "description": "Toyota Auris 2012 argent à vendre à Yaoundé. Occasion d’Angleterre, boîte manuelle, moteur essence VVT-i 4 cylindres, volant converti, climatisation et peinture d’origine. Kilométrage : 88 000 km. Prix : 5 500 000 FCFA. Découvrez les photos réelles de l’extérieur, de l’habitacle et du coffre. Contactez Mboa Auto pour organiser une visite sur rendez-vous.",
     "cover": "01.jpg",
-    "photos": 8,
+    "photos": 12,
     "photo_files": [
       "01.jpg",
       "02.jpg",
@@ -604,10 +604,18 @@
       "05.jpg",
       "06.jpg",
       "07.jpg",
-      "08.jpg"
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg"
     ],
     "status": "disponible",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "transmission": "Manuelle",
+    "engine": "Essence VVT-i 4 cylindres",
+    "mileage_km": 88000,
+    "condition": "used"
   },
   {
     "slug": "toyota-vxr-f56f0528-fcb3-4c79-aa15-7860513e08ac",
