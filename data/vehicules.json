@@ -1475,5 +1475,38 @@
     "mileage_km": 95648,
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-auris-2010-essence-automatique",
+    "brand": "Toyota",
+    "name": "Toyota Auris 2010 – Essence automatique",
+    "year": 2010,
+    "type": "Compacte",
+    "fuel": "Essence",
+    "price": 6000000,
+    "price_display": "6 000 000 FCFA",
+    "price_words": "Six millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Boîte automatique • Moteur essence VVT-i (1NZ-FE) • Occasion Europe • Arrivée au Cameroun il y a une semaine selon le vendeur • Gris bleuté • État proche du neuf annoncé",
+    "description": "Toyota Auris 2010 gris bleuté à vendre à Yaoundé. Occasion d’Europe, boîte automatique et moteur essence VVT-i (code 1NZ-FE visible sur la photo du moteur). Arrivée au Cameroun il y a une semaine, en état proche du neuf selon le vendeur, à constater lors de la visite. Prix : 6 000 000 FCFA. Photos réelles de l’extérieur, de l’habitacle, du moteur et du compteur. Contactez Mboa Auto pour obtenir les informations complémentaires et organiser une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 10,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique",
+    "engine": "Essence VVT-i, code 1NZ-FE",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
