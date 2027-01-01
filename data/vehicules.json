@@ -1369,5 +1369,34 @@
     "engine": "Essence",
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "toyota-fortuner-2019-essence-v6",
+    "brand": "Toyota",
+    "name": "Toyota Fortuner 2019 – Essence V6",
+    "year": 2019,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 21000000,
+    "price_display": "21 000 000 FCFA",
+    "price_words": "Vingt et un millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Boîte automatique • Moteur essence V6 • Volant multifonctions • Climatisation d’origine • Sièges cuir • Gris argent",
+    "description": "Toyota Fortuner 2019 gris argent à vendre à Yaoundé. Moteur essence V6, boîte automatique, volant multifonctions, climatisation d’origine et sièges en cuir. Prix : 21 000 000 FCFA. Photos réelles de l’extérieur et de l’habitacle. Contactez Mboa Auto pour obtenir les informations complémentaires et organiser une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 6,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique",
+    "engine": "Essence V6",
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
