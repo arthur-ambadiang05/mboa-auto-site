@@ -1437,5 +1437,43 @@
     "engine": "Essence",
     "condition": "used",
     "google_sync_requested": true
+  },
+  {
+    "slug": "hyundai-tucson-2017-essence-awd",
+    "brand": "Hyundai",
+    "name": "Hyundai Tucson 2017 – Essence 1.6 GDI AWD",
+    "year": 2017,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 8000000,
+    "price_display": "8 000 000 FCFA",
+    "price_words": "Huit millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Automatique • 1,6 L GDI essence 4 cylindres • AWD 4×4 • 95 648 km au compteur • Blanc • Nouvellement immatriculé selon le vendeur • Climatisation et peinture d’origine annoncées • Jantes chromées • Démarrage à clé • Commandes au volant • Écran, Bluetooth, radio/CD, caméra",
+    "description": "Hyundai Tucson 2017 blanc à vendre à Yaoundé. Boîte automatique, moteur essence 1,6 L GDI 4 cylindres, transmission intégrale AWD 4×4. La photo du compteur affiche 95 648 km. Le vendeur annonce une immatriculation récente, la climatisation et la peinture d’origine, des jantes chromées, le démarrage à clé, les commandes au volant, un écran multimédia avec Bluetooth, radio/CD et caméra. Le témoin d’airbag est visible sur la photo du tableau de bord ; selon le vendeur, il s’éteint après le démarrage. À vérifier lors de l’inspection du véhicule. Prix : 8 000 000 FCFA. Photos réelles de l’extérieur, de l’habitacle, du moteur et du compteur. Contactez Mboa Auto pour organiser une visite sur rendez-vous à Yaoundé.",
+    "cover": "01.jpg",
+    "photos": 14,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg",
+      "09.jpg",
+      "10.jpg",
+      "11.jpg",
+      "12.jpg",
+      "13.jpg",
+      "14.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique",
+    "engine": "Essence 1,6 L GDI 4 cylindres",
+    "mileage_km": 95648,
+    "condition": "used",
+    "google_sync_requested": true
   }
 ]
