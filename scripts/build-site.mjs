@@ -1,4 +1,5 @@
 import { buildSeo } from './build-seo.mjs';
+import {versionContactScripts} from './version-contact-scripts.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
@@ -38,6 +39,7 @@ for (const vehicle of publishedCatalogue) {
 }
 writeFileSync(publishedCataloguePath, JSON.stringify(publishedCatalogue, null, 2) + '\n');
 buildSeo(output);
+versionContactScripts(output);
 for (const args of [['ci'], ['exec', '--', 'expo', 'export', '--platform', 'web', '--output-dir', '../public-site/application']]) {
  const result = spawnSync('npm', args, { cwd: resolve(root, 'mobile'), stdio: 'inherit', env: { ...process.env, CI: '1', EXPO_NO_TELEMETRY: '1', MBOA_WEB_PREVIEW: '1' } });
  if (result.status !== 0) process.exit(result.status || 1);
