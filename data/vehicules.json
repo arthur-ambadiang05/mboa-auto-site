@@ -1095,18 +1095,18 @@
   {
     "slug": "tucson-116a9273-ef32-4d59-90a9-fb0e6ad26fb4",
     "brand": "Hyundai",
-    "name": "Tucson",
+    "name": "Tucson 2012 – Essence automatique AWD",
     "year": 2012,
     "type": "SUV",
     "fuel": "Essence",
-    "price": 7800000,
-    "price_display": "7 800 000 FCFA",
-    "price_words": "Sept millions huit cents mille",
+    "price": 8500000,
+    "price_display": "8 500 000 FCFA",
+    "price_words": "Huit millions cinq cent mille francs CFA",
     "location": "Yaoundé",
-    "specs": "Tucson 2012 occasion d'Europe essence 4 cylindres kilométrage 123 milles km boîte automatic siège en cuir AWD 4X4 actifs",
-    "description": "Tucson 2012 occasion d'Europe essence 4 cylindres kilométrage 123 milles km boîte automatic siège en cuir AWD 4X4 actifs",
+    "specs": "Boîte automatique • Moteur essence 4 cylindres • AWD (4×4) • Occasion Europe • Climatisation • Vert argent • Roue de secours temporaire visible sur les photos",
+    "description": "Hyundai Tucson 2012 vert argent, essence 4 cylindres et boîte automatique, à vendre à Yaoundé au prix de 8 500 000 FCFA. Occasion d’Europe, transmission AWD (4×4) et climatisation. Treize photos authentiques présentent la carrosserie, l’habitacle, le coffre, le badge AWD et le tableau de bord. Roue de secours temporaire visible sur les photos ; à vérifier lors de la visite. Contactez Mboa Auto pour confirmer la disponibilité et organiser une visite sur rendez-vous.",
     "cover": "01.jpg",
-    "photos": 12,
+    "photos": 13,
     "photo_files": [
       "01.jpg",
       "02.jpg",
@@ -1119,10 +1119,15 @@
       "09.jpg",
       "10.jpg",
       "11.jpg",
-      "12.jpg"
+      "12.jpg",
+      "13.jpg"
     ],
     "status": "disponible",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "transmission": "Automatique",
+    "engine": "Essence 4 cylindres",
+    "condition": "used",
+    "seo_title": "Hyundai Tucson 2012 automatique essence AWD 4×4 à vendre à Yaoundé – 8 500 000 FCFA"
   },
   {
     "slug": "matrix-7d423af6-476b-4264-94e6-432ad81101dd",
