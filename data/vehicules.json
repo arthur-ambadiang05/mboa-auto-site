@@ -10,8 +10,8 @@
     "price_display": "13 500 000 FCFA",
     "price_words": "Treize millions cinq cent mille francs CFA",
     "location": "Yaoundé",
-    "specs": "XLE AWD • 4×4 • Essence 2,5 L 4 cylindres • Automatique • Occasion Europe • Rouge • Sièges tissu • Écran multimédia • Jantes alliage",
-    "description": "Toyota RAV4 XLE AWD 2017 rouge à vendre à Yaoundé au prix de 13 500 000 FCFA. Occasion d’Europe, moteur essence 2,5 L quatre cylindres, boîte automatique et transmission intégrale AWD (4×4). Habitacle tissu, écran multimédia et jantes alliage visibles sur les photos réelles. Très propre selon le propriétaire. Contactez Mboa Auto pour organiser une visite et confirmer les détails du véhicule.",
+    "specs": "XLE AWD • 4×4 • Essence 2,5 L 4 cylindres • Automatique • Occasion Europe • Rouge • Sièges tissu • Écran multimédia • Jantes alliage • 76 000 km",
+    "description": "Toyota RAV4 XLE AWD 2017 rouge à vendre à Yaoundé au prix de 13 500 000 FCFA. Occasion d’Europe, moteur essence 2,5 L quatre cylindres, boîte automatique et transmission intégrale AWD (4×4). Habitacle tissu, écran multimédia et jantes alliage visibles sur les photos réelles. Kilométrage : 76 000 km. Très propre selon le propriétaire. Contactez Mboa Auto pour organiser une visite et confirmer les détails du véhicule.",
     "cover": "01.jpg",
     "photos": 7,
     "photo_files": [
@@ -28,7 +28,8 @@
     "engine": "Essence 2,5 L 4 cylindres",
     "condition": "used",
     "google_sync_requested": true,
-    "seo_title": "Toyota RAV4 XLE AWD 2017 essence automatique 4×4 à vendre à Yaoundé – 13 500 000 FCFA"
+    "seo_title": "Toyota RAV4 XLE AWD 2017 essence automatique 4×4 à vendre à Yaoundé – 13 500 000 FCFA",
+    "mileage_km": 76000
   },
   {
     "slug": "toyota-rav4-2005-nkoabang",
