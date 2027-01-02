@@ -1,5 +1,37 @@
 [
   {
+    "slug": "toyota-avensis-2005-essence-manuelle",
+    "brand": "Toyota",
+    "name": "Avensis 2005 – Essence 1.6 VVT-i manuelle",
+    "year": 2005,
+    "type": "Berline",
+    "fuel": "Essence",
+    "price": 5000000,
+    "price_display": "5 000 000 FCFA",
+    "price_words": "Cinq millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "Occasion belge • Essence 1,6 L VVT-i 4 cylindres • Manuelle • Volant direct • Climatisation • Peinture d’origine • Très propre • Rouge",
+    "description": "Toyota Avensis 2005 rouge à vendre à Yaoundé au prix de 5 000 000 FCFA. Occasion de Belgique, moteur essence 1,6 L VVT-i 4 cylindres, boîte manuelle et volant direct. Climatisation, peinture d’origine et véhicule très propre. Les véritables photographies présentent la carrosserie, l’habitacle et le moteur. Contactez Mboa Auto pour organiser une visite à Yaoundé sur rendez-vous.",
+    "cover": "01.jpg",
+    "photos": 8,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Manuelle",
+    "engine": "Essence 1,6 L VVT-i 4 cylindres",
+    "condition": "used",
+    "google_sync_requested": true,
+    "seo_title": "Toyota Avensis 2005 essence VVT-i manuelle à vendre à Yaoundé – 5 000 000 FCFA"
+  },
+  {
     "slug": "toyota-avensis-2005-essence-automatique",
     "brand": "Toyota",
     "name": "Avensis 2005 – Essence 2.0 VVT-i automatique",
