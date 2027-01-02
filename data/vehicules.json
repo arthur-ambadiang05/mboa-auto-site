@@ -1,5 +1,38 @@
 [
   {
+    "slug": "lexus-tx-500h-f-sport-2025-hybride-awd",
+    "brand": "Lexus",
+    "name": "TX 500h F SPORT Performance 2025 – Hybride AWD",
+    "year": 2025,
+    "type": "SUV",
+    "fuel": "Hybride",
+    "price": 53000000,
+    "price_display": "53 000 000 FCFA",
+    "price_words": "Cinquante-trois millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "7 900 km • Hybride essence • Automatique • AWD DIRECT4 • Gris argenté • Toit panoramique • Grand écran central • Sièges bicolores F SPORT • Jantes alliage • Prix négociable",
+    "description": "Lexus TX 500h F SPORT Performance 2025 gris argenté à vendre à Yaoundé. SUV hybride essence, boîte automatique et transmission intégrale AWD DIRECT4. Kilométrage : 7 900 km. Selon la fiche constructeur Lexus USA 2025, la motorisation de ce modèle associe un 2,4 L turbo à un système hybride de 366 hp (puissance totale) et une boîte automatique à 6 rapports. Les photos réelles montrent le toit panoramique, le grand écran central, les sièges bicolores F SPORT et les jantes en alliage. Prix : 53 000 000 FCFA négociables. Sept photographies authentiques de la carrosserie et de l’habitacle. Contactez Mboa Auto pour organiser une visite à Yaoundé et vérifier les équipements de cet exemplaire.",
+    "cover": "01.jpg",
+    "photos": 7,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique 6 rapports",
+    "engine": "Hybride essence 2,4 L turbo",
+    "mileage_km": 7900,
+    "condition": "used",
+    "google_sync_requested": true,
+    "seo_title": "Lexus TX 500h F SPORT 2025 hybride automatique AWD à vendre à Yaoundé – 53 000 000 FCFA",
+    "manufacturer_source": "https://pressroom.lexus.com/stylish-spacious-and-sporty-2025-lexus-tx-adds-f-sport-handling/"
+  },
+  {
     "slug": "toyota-4runner-2007-v6-essence-automatique-4x4",
     "brand": "Toyota",
     "name": "4Runner Limited 2007 – V6 essence automatique 4×4",
