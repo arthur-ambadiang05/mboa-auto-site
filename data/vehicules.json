@@ -1731,8 +1731,8 @@
     "price_display": "3 800 000 FCFA",
     "price_words": "Trois millions huit cent mille francs CFA",
     "location": "Yaoundé",
-    "specs": "Essence • 90 000 km déclarés • Volant direct • Nouvellement immatriculée • Écran Android • Sièges chauffants • Climatisation déclarée • Gris foncé",
-    "description": "Toyota Corolla 115 2006 gris foncé à vendre à Yaoundé. Moteur essence, volant direct et lecteur Android. Véhicule nouvellement immatriculé, sièges chauffants, climatisation glaciale et bon état selon les indications du vendeur. Kilométrage déclaré : 90 000 km. Prix : 3 800 000 FCFA. Treize photographies authentiques du véhicule, dont extérieur, habitacle, coffre et moteur. Contactez Mboa Auto pour obtenir des renseignements et organiser une visite sur rendez-vous à Yaoundé.",
+    "specs": "Essence • Boîte manuelle • 90 000 km • Volant direct • Nouvellement immatriculée • Écran Android • Sièges chauffants • Climatisation • Gris foncé",
+    "description": "Toyota Corolla 115 2006 gris foncé à vendre à Yaoundé. Moteur essence, boîte manuelle, volant direct et lecteur Android. Véhicule nouvellement immatriculé, sièges chauffants, climatisation glaciale et bon état. Kilométrage : 90 000 km. Prix : 3 800 000 FCFA. Treize photographies authentiques du véhicule, dont extérieur, habitacle, coffre et moteur. Contactez Mboa Auto pour obtenir des renseignements et organiser une visite sur rendez-vous à Yaoundé.",
     "cover": "01.jpg",
     "photos": 13,
     "photo_files": [
@@ -1754,7 +1754,8 @@
     "engine": "Essence",
     "mileage_km": 90000,
     "condition": "used",
-    "google_sync_requested": true
+    "google_sync_requested": true,
+    "transmission": "Manuelle"
   },
   {
     "slug": "toyota-vitz-2010-automatique",
