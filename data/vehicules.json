@@ -1,5 +1,35 @@
 [
   {
+    "slug": "mercedes-benz-gls-450-4matic-2018",
+    "brand": "Mercedes-Benz",
+    "name": "GLS 450 4MATIC 2018 – V6 biturbo automatique",
+    "year": 2018,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 23000000,
+    "price_display": "23 000 000 FCFA",
+    "price_words": "Vingt-trois millions de francs CFA",
+    "location": "Yaoundé",
+    "specs": "145 000 km • Occasion USA • 6 mois au Cameroun • V6 essence biturbo 3,0 L • 362 hp SAE • Automatique 9G-TRONIC • 4MATIC • 7 places • Noir • Écran multimédia • Commandes au volant • Jantes alliage • Marchepieds",
+    "description": "Mercedes-Benz GLS 450 4MATIC 2018 noir à vendre à Yaoundé : 23 000 000 FCFA. SUV sept places, moteur essence V6 biturbo 3,0 L, boîte automatique 9G-TRONIC et transmission intégrale 4MATIC selon les spécifications constructeur américaines. 145 000 km, occasion USA arrivée au Cameroun il y a six mois. Sellerie noire, écran multimédia, commandes au volant, jantes alliage, marchepieds et barres de toit visibles sur les véritables photos. Contactez Mboa Auto pour organiser une visite et confirmer les équipements.",
+    "cover": "01.jpg",
+    "photos": 5,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique",
+    "engine": "Essence V6 biturbo 3,0 L",
+    "condition": "used",
+    "google_sync_requested": true,
+    "seo_title": "Mercedes-Benz GLS 450 4MATIC 2018 essence V6 biturbo automatique à vendre à Yaoundé – 23 000 000 FCFA",
+    "mileage_km": 145000
+  },
+  {
     "slug": "toyota-rav4-xle-awd-2017-rouge",
     "brand": "Toyota",
     "name": "RAV4 XLE AWD 2017 – Essence automatique 4×4",
