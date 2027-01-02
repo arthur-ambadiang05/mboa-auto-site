@@ -57,7 +57,7 @@ export function buildSeo(output) {
    }
    continue;
   }
-  const url='https://mboaauto.com'+href(v), title=model(v)+' à vendre à '+v.location+' | Mboa Auto', desc=description(v);
+  const url='https://mboaauto.com'+href(v), title=v.seo_title || model(v)+' à vendre à '+v.location+' | Mboa Auto', desc=description(v);
   const files=Array.isArray(v.photo_files)&&v.photo_files.length?v.photo_files:Array.from({length:Number(v.photos||1)},(_,i)=>String(i+1).padStart(2,'0')+'.jpg');
   const cover=files.includes(v.cover)?v.cover:files[0], ordered=[cover,...files.filter(x=>x!==cover)];
   const photo=file=>'/assets/cars/'+esc(v.slug)+'/'+esc(file);
