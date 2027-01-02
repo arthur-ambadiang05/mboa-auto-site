@@ -1,5 +1,37 @@
 [
   {
+    "slug": "toyota-4runner-2007-v6-essence-automatique-4x4",
+    "brand": "Toyota",
+    "name": "4Runner Limited 2007 – V6 essence automatique 4×4",
+    "year": 2007,
+    "type": "SUV",
+    "fuel": "Essence",
+    "price": 6500000,
+    "price_display": "6 500 000 FCFA",
+    "price_words": "Six millions cinq cent mille francs CFA",
+    "location": "Yaoundé, Golf",
+    "specs": "Moteur V6 essence 4,0 L • Boîte automatique 5 rapports • 4×4 • 5 places • Climatisation • Intérieur tissu • Jantes alliage • Marchepieds • Barres de toit • Attelage remorque • Seconde main, déjà immatriculé • Prix négociable",
+    "description": "Toyota 4Runner Limited 2007 gris foncé à vendre à Yaoundé, quartier Golf, au prix de 6 500 000 FCFA négociables. Moteur V6 essence 4,0 L, boîte automatique à 5 rapports, transmission 4×4 et 5 places. Seconde main, déjà immatriculé, climatisation fonctionnelle, intérieur tissu, jantes alliage, marchepieds, barres de toit et attelage remorque. Huit photographies authentiques du véhicule montrent la carrosserie et l’habitacle. Contactez Mboa Auto pour organiser une visite à Yaoundé sur rendez-vous.",
+    "cover": "01.jpg",
+    "photos": 8,
+    "photo_files": [
+      "01.jpg",
+      "02.jpg",
+      "03.jpg",
+      "04.jpg",
+      "05.jpg",
+      "06.jpg",
+      "07.jpg",
+      "08.jpg"
+    ],
+    "status": "disponible",
+    "transmission": "Automatique 5 rapports",
+    "engine": "V6 essence 4,0 L",
+    "condition": "used",
+    "google_sync_requested": true,
+    "seo_title": "Toyota 4Runner Limited 2007 V6 essence automatique 4×4 à vendre à Yaoundé – 6 500 000 FCFA"
+  },
+  {
     "slug": "toyota-corolla-1992-gl-essence-manuelle-rouge",
     "brand": "Toyota",
     "name": "Corolla 1992 GL – Essence manuelle",
